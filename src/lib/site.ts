@@ -44,7 +44,7 @@ export const stats = [
 
 /* Bump this whenever the site's own copy changes (stats, releases, wording).
    It is the site's date, not the app's -- the release list above tracks that. */
-export const lastUpdated = "2026-11-11";
+export const lastUpdated = "2026-12-20";
 
 export const navLinks = [
   { href: "/", label: "Home" },
@@ -89,6 +89,24 @@ export const audiences = [
 /* Full release history, newest first, matching the store listings. The About
    page shows only the most recent few and keeps the rest behind a toggle. */
 export const releases = [
+  {
+    version: "3.0.0",
+    date: "2026-12-20",
+    notes: [
+      "Redesigned create pages for events and announcements",
+      "Stronger general app security",
+      "Changed Teams tab to Announcements tab",
+    ],
+  },
+  {
+    version: "2.3.0",
+    date: "2026-11-12",
+    notes: [
+      "Revamped Points Tab (now Platoon Tab)",
+      "Revamped Calendar Page Event Creation",
+      "Fixed broken end time and parent event submissions",
+    ],
+  },
   {
     version: "2.2.0",
     date: "2026-11-03",
