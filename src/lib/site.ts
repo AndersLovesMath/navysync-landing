@@ -25,9 +25,11 @@ export const founder = {
    states not listed render as empty tiles. */
 export const programsByState: Record<string, number> = {
   CA: 11,
-  FL: 1,
+  FL: 2,
   NV: 1,
   PA: 1,
+  SC: 1,
+  TX: 1,
 };
 
 export const programCount = Object.values(programsByState).reduce(
@@ -44,7 +46,7 @@ export const stats = [
 
 /* Bump this whenever the site's own copy changes (stats, releases, wording).
    It is the site's date, not the app's -- the release list above tracks that. */
-export const lastUpdated = "2026-12-20";
+export const lastUpdated = "2026-12-30";
 
 export const navLinks = [
   { href: "/", label: "Home" },
