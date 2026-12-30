@@ -41,7 +41,7 @@ export const stats = [
   { value: "1000+", label: "Downloads" },
   { value: String(programCount), label: "Schools" },
   { value: String(Object.keys(programsByState).length), label: "States" },
-  { value: "5.0", label: "App Store rating" },
+  { value: "4.9", label: "App Store rating" },
 ];
 
 /* Bump this whenever the site's own copy changes (stats, releases, wording).

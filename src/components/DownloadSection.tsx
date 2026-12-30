@@ -26,7 +26,7 @@ export default function DownloadSection() {
                 <Stars />
               </span>
               <p className="text-sm font-medium text-on-surface-variant">
-                5.0 on the App Store
+                4.9 on the App Store
               </p>
             </div>
 
